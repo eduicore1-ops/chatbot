@@ -1,0 +1,6 @@
+{
+  "name": "인문대학 학사안내실",
+  "description": "인문대학 학생들을 위한 전공 이수, 복수·부전공, 교직, 졸업 요건 맞춤형 학사 안내 챗봇 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
